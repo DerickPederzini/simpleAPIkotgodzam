@@ -8,7 +8,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
-import br.com.DerickPederzini.meuseguroalto.components.forms.QuoteForm
+import br.com.DerickPederzini.meuseguroalto.model.CarInsurancePlan
+import br.com.DerickPederzini.meuseguroalto.ui.components.forms.QuoteForm
 import br.com.DerickPederzini.meuseguroalto.model.QuoteInput
 
 @Composable
@@ -18,16 +19,21 @@ fun QuoteScreen(modifier: Modifier = Modifier) {
             save = {
                 listOf(
                     it.text,
-                    it.email
+                    it.email,
+                    it.phone,
+                    it.carInsuranceType,
+                    it.carType
                 )
             },
             restore = {
                 QuoteInput(
-                    text = it[0],
-                    email = it[1]
+                    text = it[0] as String,
+                    email = it[1] as String,
+                    phone = it[2] as String,
+                    carInsuranceType = CarInsurancePlan.entries[it[3] as Int]
                 )
             })
-    ) { mutableStateOf(QuoteInput(text = "", email = "")) }
+    ) { mutableStateOf(QuoteInput(text = "", email = "", phone = "")) }
 
     QuoteForm(
         state = input,

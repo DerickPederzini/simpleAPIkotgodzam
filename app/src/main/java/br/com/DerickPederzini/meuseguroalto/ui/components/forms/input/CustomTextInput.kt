@@ -1,4 +1,4 @@
-package br.com.DerickPederzini.meuseguroalto.components.forms.input
+package br.com.DerickPederzini.meuseguroalto.ui.components.forms.input
 
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding

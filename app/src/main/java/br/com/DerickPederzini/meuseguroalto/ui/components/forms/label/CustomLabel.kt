@@ -1,4 +1,4 @@
-package br.com.DerickPederzini.meuseguroalto.components.forms.label
+package br.com.DerickPederzini.meuseguroalto.ui.components.forms.label
 
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme

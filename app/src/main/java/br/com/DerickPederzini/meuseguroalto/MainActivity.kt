@@ -22,7 +22,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
-import br.com.DerickPederzini.meuseguroalto.components.forms.QuoteForm
+import br.com.DerickPederzini.meuseguroalto.ui.components.forms.QuoteForm
 import br.com.DerickPederzini.meuseguroalto.screens.QuoteScreen
 import br.com.DerickPederzini.meuseguroalto.ui.theme.MeuSeguroAltoTheme
 
